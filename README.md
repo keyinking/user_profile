@@ -5,8 +5,15 @@
 ## 本地预览
 直接打开 `index.html`。
 
-## GitHub Pages
-仓库 Settings → Pages → Build and deployment → Deploy from a branch → Branch 选择 `main`，目录选择 `/(root)`，保存后等待部署完成。
+## GitHub Pages 发布
+1. 打开仓库 Settings → Pages。
+2. 在 Build and deployment 中，将 Source 设置为 **GitHub Actions**。
+3. 推送到 `main` 分支后，工作流会自动构建并发布网站。
+4. 在仓库 Actions 页面查看 **Deploy portfolio to GitHub Pages**，确认运行状态为绿色成功。
+
+网站地址： https://keyinking.github.io/user_profile/
+
+工作流配置文件：`.github/workflows/deploy-pages.yml`
 
 ## 内容原则
 - 银行项目仅展示脱敏后的职责和通用技术实践。
